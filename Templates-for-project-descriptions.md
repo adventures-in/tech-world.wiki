@@ -6,6 +6,9 @@ If each project has a list of topics that people may be interested in, it will m
 
 The sections could be: 
 
+### targets 
+eg. ios, android, web, macos 
+
 ### state management 
 eg. provider
 
