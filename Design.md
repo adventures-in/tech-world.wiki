@@ -26,3 +26,8 @@
 ## XD Screenshots 
 
 <img width="973" alt="Screen Shot 2020-06-30 at 1 37 38 am" src="https://user-images.githubusercontent.com/1059276/86026178-72021a80-ba72-11ea-9dc6-9fd8df0f6a1e.png">
+
+# Icons 
+
+https://material.io/resources/icons/
+
