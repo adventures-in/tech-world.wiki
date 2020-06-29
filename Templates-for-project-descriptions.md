@@ -2,7 +2,7 @@
 ## On the Meetup 
 - Created On 
 - Number of contributors 
-- Summary of topics covered 
+- Summary of topics covered (topics could links to topic on adventures_in site) 
 
 ## Relevant Topics 
 
