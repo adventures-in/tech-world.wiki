@@ -1,3 +1,7 @@
+# On Second Thought (initial thoughts below) 
+
+Let's just use Redux, the structure and the level of transparency you get into how state changes as the app runs makes messing about with other approaches not worth the bother, imo. 
+
 # Initial Decisions 
 
 Let's start with something similar to the Chat App, which I will call: 
