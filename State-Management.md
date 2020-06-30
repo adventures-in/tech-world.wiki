@@ -9,8 +9,15 @@ If this setup becomes unwieldy, let's consider something more structured, like R
 The only specification I know of for BLoC is the talk where the pattern was introduced by one of the authors. 
 23 mins in: https://youtu.be/PLHln7wHgPE?t=1379 
 
+### BLoC Design Guidelines 
 1. Inputs and outputs are simple Streams/Sinks only 
 2. Dependencies must be injectable and platform agnostic 
 3. No platform branching allowed 
 4. Implementation can be whatever you want if you follow the previous rules 
    a. But may I suggest reactive programming? 
+
+### UI Design Guidelines 
+1. Each "complex enough" component has a corresponding BLoC 
+2. Components should send inputs "as is"
+3. Components should show outputs as close as possible to "as is" 
+4. All branching should based on simple BLoC boolean outputs 
