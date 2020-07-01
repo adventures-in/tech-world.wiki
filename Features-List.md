@@ -19,3 +19,7 @@
   - highlighted Tips sections 
   - report a mistake 
 
+## Project Management 
+
+- Connect to APIs for popular project management tools
+  - [APIs of the Most Popular Project Management Applications](https://project-management.com/api-of-the-most-popular-project-management-applications/) 
