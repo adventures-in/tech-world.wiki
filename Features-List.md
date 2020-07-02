@@ -2,7 +2,8 @@
 ## Augment Meetups 
 - any activity should register that person made it to the meetup 
 - automatically send a message to everyone that didn't attend asking if there is anything we can do to improve / make it easier 
- 
+- allow people to stop getting automated messages when they don't attend 
+
 ## Tinder style - express interest in projects 
 
 - "Is this project relevant to you?" like Steam 
