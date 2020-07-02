@@ -1,4 +1,4 @@
-#### TL;DR - this is just some musing at this point and a reminder to discuss with others (probably just you @tourdownunder at this point) 
+#### TL;DR - this is just some musing at this point and a reminder to discuss with others 
 
 - initially I created a Firebase project: [adventures-in - Firebase](https://console.firebase.google.com/project/adventures-in/overview) with apps called "iOS Chat" and "Android Chat", hoping to provide a common backend for different Flutter projects that people wanted to create.
 - in hindsight that was misguided as we can't have multiple databases or cloud functions (yet) so too much is shared 
