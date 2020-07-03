@@ -28,3 +28,7 @@
 
 - Connect to APIs for popular project management tools
   - [APIs of the Most Popular Project Management Applications](https://project-management.com/api-of-the-most-popular-project-management-applications/) 
+
+## Hack Sessions 
+
+- anyone can schedule a hack session -> answer some questions about what you'll be working on, topics you can help with, etc. 
