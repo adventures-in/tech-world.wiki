@@ -31,6 +31,8 @@
 
 ### Project Descriptions 
 
+- parse pubspecs to suggest options for project descriptions 
+
 - governance, eg: 
   - collaborators -> PRs need 1 review (The Kevin Bacon) 
   - overseer (abused their power 0 times) (The Phoebe Wallace Bridges) 
