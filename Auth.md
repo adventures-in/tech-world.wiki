@@ -13,6 +13,10 @@ There are some powerful options for configuring hosting:
 What about dynamic links? 
 - [Set up a custom domain for Dynamic Links  |  Firebase](https://firebase.google.com/docs/dynamic-links/custom-domains#priority_order)
 
+We can set the headers, but probably not with a parsed variable:
+- [Configure hosting behavior  |  Firebase > Headers](https://firebase.google.com/docs/hosting/full-config#headers)
+
+
 Resources: 
 - [Advance Url Navigation for Flutter Web - Flutter Community - Medium](https://medium.com/flutter-community/advance-url-navigation-for-flutter-web-d8b5f2d424e6)
 - [onGenerateRoute property - MaterialApp class - material library - Dart API](https://api.flutter.dev/flutter/material/MaterialApp/onGenerateRoute.html)
