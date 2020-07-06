@@ -1,6 +1,9 @@
 Working on: [i3: Add sign in with github + firebase auth by nickmeinhold · Pull Request #32 · Adventures-In/Tech-World](https://github.com/Adventures-In/Tech-World/pull/32)
 
-[GitHub OAuth application settings](https://github.com/organizations/Adventures-In/settings/applications/1327180)
+Common destinations: 
+- https://adventures-in-tech-world.web.app/#/
+- [GitHub OAuth application settings](https://github.com/organizations/Adventures-In/settings/applications/1327180)
+- [adventures-in-tech-world – Firebase console](https://console.firebase.google.com/project/adventures-in-tech-world/functions/logs?search=&severity=DEBUG&)
 
 There are some powerful options for configuring hosting:
 - [Configure hosting behavior  |  Firebase](https://firebase.google.com/docs/hosting/full-config)
@@ -10,6 +13,14 @@ There are some powerful options for configuring hosting:
 What about dynamic links? 
 - [Set up a custom domain for Dynamic Links  |  Firebase](https://firebase.google.com/docs/dynamic-links/custom-domains#priority_order)
 
+Resources: 
+- [Advance Url Navigation for Flutter Web - Flutter Community - Medium](https://medium.com/flutter-community/advance-url-navigation-for-flutter-web-d8b5f2d424e6)
+- [onGenerateRoute property - MaterialApp class - material library - Dart API](https://api.flutter.dev/flutter/material/MaterialApp/onGenerateRoute.html)
+- [Flutter - Flutter Web - 404 - Direct URL - No Hash](https://www.didierboelens.com/2020/02/flutter-web-404-direct-url-no-hash/)
+- [Pass arguments to a named route - Flutter](https://flutter.dev/docs/cookbook/navigation/navigate-with-arguments)
+- [dart - Navigate to a webpage directly with url parameters in flutter web - Stack Overflow](https://stackoverflow.com/questions/60583232/navigate-to-a-webpage-directly-with-url-parameters-in-flutter-web)
+- [HTTP Functions  |  Cloud Functions Documentation  |  Google Cloud](https://cloud.google.com/functions/docs/writing/http)
+- [Get Query Strings and Parameters in Express.js](https://stackabuse.com/get-query-strings-and-parameters-in-express-js/)
 
 A `StoreConnector` at the top of the widget tree rebuilds based on `AppState.authState`, and either `HomePage` or `AuthPage` is built.  The initial state is `AuthState.checking` so `AuthPage` is always built first. 
 
