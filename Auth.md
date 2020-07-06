@@ -3,7 +3,7 @@ Working on: [i3: Add sign in with github + firebase auth by nickmeinhold · Pull
 Common destinations: 
 - https://adventures-in-tech-world.web.app/#/
 - [GitHub OAuth application settings](https://github.com/organizations/Adventures-In/settings/applications/1327180)
-- [adventures-in-tech-world – Firebase console](https://console.firebase.google.com/project/adventures-in-tech-world/functions/logs?search=&severity=DEBUG&)
+- [adventures-in-tech-world > cloud functions – Firebase console](https://console.firebase.google.com/project/adventures-in-tech-world/functions/logs?search=&severity=DEBUG&)
 
 There are some powerful options for configuring hosting:
 - [Configure hosting behavior  |  Firebase](https://firebase.google.com/docs/hosting/full-config)
