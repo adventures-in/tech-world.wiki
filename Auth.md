@@ -16,6 +16,7 @@ What about dynamic links?
 We can set the headers, but probably not with a parsed variable:
 - [Configure hosting behavior  |  Firebase > Headers](https://firebase.google.com/docs/hosting/full-config#headers)
 
+We can send data through the github auth sequence using `state`, see [Authorizing OAuth Apps | GitHub Developer Guide](https://developer.github.com/apps/building-oauth-apps/authorizing-oauth-apps/) 
 
 Resources: 
 - [Advance Url Navigation for Flutter Web - Flutter Community - Medium](https://medium.com/flutter-community/advance-url-navigation-for-flutter-web-d8b5f2d424e6)
