@@ -12,11 +12,24 @@ There are some powerful options for configuring hosting:
 
 What about dynamic links? 
 - [Set up a custom domain for Dynamic Links  |  Firebase](https://firebase.google.com/docs/dynamic-links/custom-domains#priority_order)
+- [Dynamic Links in Flutter a Complete guide - FilledStacks](https://www.filledstacks.com/post/dynamic-links-in-flutter-a-complete-guide/)
 
 We can set the headers, but probably not with a parsed variable:
 - [Configure hosting behavior  |  Firebase > Headers](https://firebase.google.com/docs/hosting/full-config#headers)
 
-We can send data through the github auth sequence using `state`, see [Authorizing OAuth Apps | GitHub Developer Guide](https://developer.github.com/apps/building-oauth-apps/authorizing-oauth-apps/) 
+We can send data through the github auth sequence using `state`
+- [Authorizing OAuth Apps | GitHub Developer Guide](https://developer.github.com/apps/building-oauth-apps/authorizing-oauth-apps/) 
+
+Can we use the Firebase JS SDK? (doesn't appear to be available for the Flutter plugin, could we write a plugin?) 
+- [Authenticate Using GitHub with JavaScript  |  Firebase](https://firebase.google.com/docs/auth/web/github-auth) 
+- [How to Write a Flutter Web Plugin - Flutter - Medium](https://medium.com/flutter/how-to-write-a-flutter-web-plugin-5e26c689ea1) 
+
+We can require authorization in the cloud function: 
+- https://stackoverflow.com/a/42752550/1992736 
+- [functions-samples/authorized-https-endpoint at master · firebase/functions-samples](https://github.com/firebase/functions-samples/tree/master/authorized-https-endpoint) 
+
+We can configure hosting to redirect to a cloud function: 
+- https://firebase.google.com/docs/hosting/full-config#direct_requests_to_a_function 
 
 Resources: 
 - [Advance Url Navigation for Flutter Web - Flutter Community - Medium](https://medium.com/flutter-community/advance-url-navigation-for-flutter-web-d8b5f2d424e6)
@@ -26,6 +39,7 @@ Resources:
 - [dart - Navigate to a webpage directly with url parameters in flutter web - Stack Overflow](https://stackoverflow.com/questions/60583232/navigate-to-a-webpage-directly-with-url-parameters-in-flutter-web)
 - [HTTP Functions  |  Cloud Functions Documentation  |  Google Cloud](https://cloud.google.com/functions/docs/writing/http)
 - [Get Query Strings and Parameters in Express.js](https://stackabuse.com/get-query-strings-and-parameters-in-express-js/)
+- [Implementing Firebase GitHub Authentication in Flutter](https://medium.com/flutter-community/implementing-firebase-github-authentication-in-flutter-1c49a172c648)
 
 A `StoreConnector` at the top of the widget tree rebuilds based on `AppState.authState`, and either `HomePage` or `AuthPage` is built.  The initial state is `AuthState.checking` so `AuthPage` is always built first. 
 
