@@ -6,15 +6,28 @@
 
 ## App Auth Flow
 
+1. listen to firebase auth state 
+   - not signed in -> sign in anonymously 
+   - signed in 
+     - anonymously -> sign in with github 
+     - with github -> get profile 
+
 A `StoreConnector` at the top of the widget tree rebuilds based on `AppState.authState`, and either `HomePage` or `AuthPage` is built.  The initial state is `AuthState.unkown` so `AuthPage` is always built first. 
 
-Two things happen (conceptually) in parallel:
-- `DealWithAuthCode` is dispatched when the app loads 
-- `CheckAuthState` is dispatched when `AuthPage` 
+- `AuthPage.onInit` dispatches `CheckAuthState`
 
-#### DealWithAuthCode 
+`CheckAuthState` -> `CheckAuthStateMiddleware` -> `platformService.getStoredGitHubToken()`
 
-- if a `code` is present, call `AuthService.exchangeCodeForToken()` which returns a `StoreAuthToken` 
+no token found
+- store `AuthStep.signingInAnonymously`
+- dispatch `SignInAnonymously`
+
+token found
+- dispatch `StoreAuthToken`
+- call `authService.signInWithFirebase()`
+- store `Adventurer`
+- store `AuthState.signedInWithFirebase`
+ 
 
 #### CheckAuthState 
 
