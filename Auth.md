@@ -19,6 +19,9 @@
 
 - [Write a Flutter desktop application](https://codelabs.developers.google.com/codelabs/flutter-github-graphql-client/#6)
 
+#### GraphQL Client 
+- using: [gql-dart/gql](https://github.com/gql-dart/gql)
+- worth a look: [graphql_flutter](https://github.com/zino-app/graphql-flutter/tree/master/packages/graphql_flutter)
 
 ## App Auth Flow
 
