@@ -4,6 +4,12 @@
 - [GitHub OAuth application settings](https://github.com/organizations/Adventures-In/settings/applications/1327180)
 - [adventures-in-tech-world > cloud functions – Firebase console](https://console.firebase.google.com/project/adventures-in-tech-world/functions/logs?search=&severity=DEBUG&)
 
+## Auth Providers 
+
+### GitHub 
+
+[Other Authentication Methods | GitHub Developer Guide](https://developer.github.com/v3/auth/)
+
 ## App Auth Flow
 
 1. listen to firebase auth state 
