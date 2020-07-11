@@ -8,9 +8,17 @@
 
 ### GitHub 
 
+#### Documentation 
+
 - [Developers - GitHub Docs](https://docs.github.com/en/developers)
 - [GitHub OAuth application settings](https://github.com/organizations/Adventures-In/settings/applications/1327180)
 - [GitHub GraphQL API - GitHub Docs](https://docs.github.com/en/graphql) 
+- [Using the Explorer | GitHub Developer Guide](https://developer.github.com/v4/guides/using-the-explorer/) 
+
+#### Example Apps 
+
+- [Write a Flutter desktop application](https://codelabs.developers.google.com/codelabs/flutter-github-graphql-client/#6)
+
 
 ## App Auth Flow
 
