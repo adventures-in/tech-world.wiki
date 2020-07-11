@@ -8,7 +8,9 @@
 
 ### GitHub 
 
-[Other Authentication Methods | GitHub Developer Guide](https://developer.github.com/v3/auth/)
+- [Developers - GitHub Docs](https://docs.github.com/en/developers)
+- [GitHub OAuth application settings](https://github.com/organizations/Adventures-In/settings/applications/1327180)
+- [GitHub GraphQL API - GitHub Docs](https://docs.github.com/en/graphql) 
 
 ## App Auth Flow
 
