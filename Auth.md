@@ -21,7 +21,7 @@
 
 #### GraphQL Client 
 - using: [gql-dart/gql](https://github.com/gql-dart/gql)
-- worth a look: [graphql_flutter](https://github.com/zino-app/graphql-flutter/tree/master/packages/graphql_flutter)
+- worth a look: [graphql_flutter](https://github.com/zino-app/graphql-flutter/tree/master/packages/graphql_flutter) (uses [gql-dart/gql](https://github.com/gql-dart/gql))
 
 ## App Auth Flow
 
