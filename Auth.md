@@ -8,7 +8,11 @@
 
 ### GitHub 
 
-#### Documentation 
+#### Important Documentation 
+
+[Identifying and authorizing users for GitHub Apps | GitHub Developer Guide](https://developer.github.com/apps/building-github-apps/identifying-and-authorizing-users-for-github-apps/)
+
+#### Other Documentation 
 
 - [Developers - GitHub Docs](https://docs.github.com/en/developers)
 - [GitHub OAuth application settings](https://github.com/organizations/Adventures-In/settings/applications/1327180)
