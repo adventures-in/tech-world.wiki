@@ -8,6 +8,22 @@
 - automatically send a message to everyone that didn't attend asking if there is anything we can do to improve / make it easier 
 - allow people to stop getting automated messages when they don't attend 
 
+## Exercises / Homework 
+- do through the week 
+- get encouragement 
+- report progress 
+- get badges 
+
+Eg. 
+- simple auth -> home page / auth page 
+- make a package, call from app 
+- make a plugin (web/android/ios/mac/linux) 
+
+## Badges 
+- badges are living things, requirements tested will change over time, badges fade, people must re-up to get them back 
+- the requirements for badges are determined by the community 
+- should also be a consistent credential that means something 
+
 ## Tinder style - express interest in projects 
 
 - "Is this project relevant to you?" like Steam 
