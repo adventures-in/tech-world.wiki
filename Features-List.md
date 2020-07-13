@@ -28,6 +28,20 @@ Eg.
 
 This looks interesting: [polls | Flutter Package](https://pub.dev/packages/polls) but I think we can do better. 
 
+### Event time preferences with a calendar 
+
+I feel like I saw one at some point that was a lot like iCal and would be perfect but now I can't find it. 
+
+Worth a look: 
+- [flutter_week_view | Flutter Package](https://pub.dev/packages/flutter_week_view) 
+
+Heatmaps would be cool 
+- [A Heatmap Calendar based on Github's contributions chart](https://flutterawesome.com/a-heatmap-calendar-based-on-githubs-contributions-chart/) 
+
+General calendar widgets: 
+- [Calendar - Flutter Awesome](https://flutterawesome.com/tag/calendar/) 
+- [Flutter Calendar Libraries Comparison | by Alison Wyllie | Flutter Community | Medium](https://medium.com/flutter-community/flutter-calendar-library-comparison-c08d5ba3cc9e) 
+
 ## Tinder style - express interest in projects 
 
 - "Is this project relevant to you?" like Steam 
