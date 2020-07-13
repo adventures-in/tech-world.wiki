@@ -1,3 +1,7 @@
+## Home Pages - individuals / groups / orgs 
+- can pin repos / wikis etc. 
+- can easily put contributing guide, style guide, etc. on a project 
+- how are projects and groups related? groups can have multiple projects, projects have one group 
 
 ## Augment Meetups 
 - any activity should register that person made it to the meetup 
