@@ -24,7 +24,17 @@ Eg.
 - the requirements for badges are determined by the community 
 - should also be a consistent credential that means something 
 
-## Polls 
+## Create events 
+
+- Everyone can create events: 
+  - provide a day / time 
+  - what you will be working on / topics you are interested in 
+  - link to Projects / Topics in the app 
+
+## Polls / Survey 
+
+Use for: 
+- finding the hours that work for the most people for events 
 
 This looks interesting: [polls | Flutter Package](https://pub.dev/packages/polls) but I think we can do better. 
 
