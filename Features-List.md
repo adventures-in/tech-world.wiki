@@ -24,6 +24,10 @@ Eg.
 - the requirements for badges are determined by the community 
 - should also be a consistent credential that means something 
 
+## Polls 
+
+This looks interesting: [polls | Flutter Package](https://pub.dev/packages/polls) but I think we can do better. 
+
 ## Tinder style - express interest in projects 
 
 - "Is this project relevant to you?" like Steam 
