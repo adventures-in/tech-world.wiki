@@ -10,6 +10,18 @@
 - Sections 
   - see below for design notes for each section 
 
+### Navigation Rail 
+
+There was no way I could find to add an item at the end of the rail so I used a Column with the navigation rail and an Avatar widget. 
+
+The problem with this method is that tapping the Avatar will not deselect the current NavigationRailItem.  The solution I think will be to navigate to a new route when the avatar is tapped.  
+
+Animations
+- [Flutter Hero Animations and PageRouteBuilder - YouTube](https://www.youtube.com/watch?v=EtImGX-5xvI&feature=youtu.be) 
+
+Relevant Issues:
+- [Implement Design for Navigation Rail · Issue #17](https://github.com/Adventures-In/Tech-World/issues/17)
+
 ## Relevant Designs 
 
 [Ico - Social Profiles by Filip Justić for Balkan Brothers on Dribbble](https://dribbble.com/shots/6491569-Ico-Social-Profiles)
