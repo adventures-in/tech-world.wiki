@@ -27,11 +27,20 @@
 
 ## App Auth Flow
 
+There are 5 auth states 
+- unknown
+- notSignedIn
+- signedInAnonymously
+- signedIn
+- signedInAndGitHubToken
+
 1. listen to firebase auth state 
-   - not signed in -> sign in anonymously 
-   - signed in 
-     - anonymously -> sign in with github 
-     - with github -> get profile 
+
+- not signed in 
+  - sign in anonymously 
+- signed in 
+  - anonymously -> sign in with github 
+  - with github -> get profile 
 
 A `StoreConnector` at the top of the widget tree rebuilds based on `AppState.authState`, and either `HomePage` or `AuthPage` is built.  The initial state is `AuthState.unkown` so `AuthPage` is always built first. 
 
