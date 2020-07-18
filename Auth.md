@@ -27,12 +27,50 @@
 
 ## App Auth Flow
 
-There are 5 auth states 
-- unknown
-- notSignedIn
-- signedInAnonymously
-- signedIn
-- signedInAndGitHubToken
+We start with:
+- `state` = `unknown` 
+- `step` = `checking` 
+
+### Auth States 
+#### unknown
+- the initial state 
+
+#### notSignedIn
+
+#### signedInAnonymously
+
+#### signedIn
+
+#### signedInAndGitHubToken
+- top level widget checks for this state and builds HomePage if found 
+
+### Auth Steps 
+#### checking 
+- the inital step 
+
+#### signingInAnonymously 
+- 
+
+#### checkingForGitHubToken
+- 
+
+#### waitingForInput
+- 
+
+#### requestingGitHubAuth
+- 
+
+#### exchangingCode
+- 
+
+#### exchangedCode
+- 
+
+#### linkingGitHub
+- 
+
+#### signingInWithFirebase
+- 
 
 1. listen to firebase auth state 
 
