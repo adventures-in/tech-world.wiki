@@ -39,10 +39,7 @@ We start with:
 
 #### signedInAnonymously
 
-#### signedIn
-
-#### signedInAndGitHubToken
-- top level widget checks for this state and builds HomePage if found 
+#### signedInWithGitHub
 
 ### Auth Steps 
 #### checking 
@@ -100,6 +97,20 @@ token found
 #### CheckAuthState 
 
 - 
+
+### Using the GitHub token 
+
+We can use the token in a Dio Interceptor:
+```Dart
+_dio.interceptors.add(
+  InterceptorsWrapper(onRequest: (RequestOptions options) async {
+    // Do something before request is sent
+    options.baseUrl = 'https://api.github.com/';
+    options.headers['Authorization'] = 'token $_token';
+    return options; //continue
+  }),
+);
+```
 
 ## GitHub Auth Sequence 
 
