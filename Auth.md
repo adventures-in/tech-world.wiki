@@ -25,8 +25,13 @@
 - using: [gql-dart/gql](https://github.com/gql-dart/gql)
 - worth a look: [graphql_flutter](https://github.com/zino-app/graphql-flutter/tree/master/packages/graphql_flutter) (uses [gql-dart/gql](https://github.com/gql-dart/gql))
 
-### Firebase Auth 
+## Firebase Auth 
 
+### Errors 
+
+[[FIREBASE_AUTH] Consider strongly typing exceptions and/or returning results with errors · Issue #2653 · FirebaseExtended/flutterfire](https://github.com/FirebaseExtended/flutterfire/issues/2653)
+
+### Auth State 
 #### Anonymous Sign In 
 
 [UserRecord is missing isAnonymous · Issue #127 · firebase/firebase-admin-node](https://github.com/firebase/firebase-admin-node/issues/127)
