@@ -25,26 +25,23 @@
 - using: [gql-dart/gql](https://github.com/gql-dart/gql)
 - worth a look: [graphql_flutter](https://github.com/zino-app/graphql-flutter/tree/master/packages/graphql_flutter) (uses [gql-dart/gql](https://github.com/gql-dart/gql))
 
-## App Auth Flow
+### Firebase Auth 
+
+#### Anonymous Sign In 
+
+[UserRecord is missing isAnonymous · Issue #127 · firebase/firebase-admin-node](https://github.com/firebase/firebase-admin-node/issues/127)
+
+#### onAuthStateChanged 
 
 [Auth | JavaScript SDK  |  Firebase > onAuthStateChanged](https://firebase.google.com/docs/reference/js/firebase.auth.Auth#onauthstatechanged)
 - the observer is only triggered on sign-in or sign-out 
 - null indicates user not signed in
 
+## App Auth Flow
 
-We start with:
-- `state` = `unknown` 
-- `step` = `checking` 
-
-### Auth States 
-#### unknown
-- the initial state 
-
-#### notSignedIn
-
-#### signedInAnonymously
-
-#### signedInWithGitHub
+Initial State:
+- `step` => `checking` 
+- `userData` => null 
 
 ### Auth Steps 
 #### checking 
