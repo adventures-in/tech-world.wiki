@@ -27,6 +27,11 @@
 
 ## App Auth Flow
 
+[Auth | JavaScript SDK  |  Firebase > onAuthStateChanged](https://firebase.google.com/docs/reference/js/firebase.auth.Auth#onauthstatechanged)
+- the observer is only triggered on sign-in or sign-out 
+- null indicates user not signed in
+
+
 We start with:
 - `state` = `unknown` 
 - `step` = `checking` 
