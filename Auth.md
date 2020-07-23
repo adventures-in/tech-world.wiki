@@ -31,6 +31,9 @@
 
 As described in [[FIREBASE_AUTH] Consider strongly typing exceptions and/or returning results with errors · Issue #2653 · FirebaseExtended/flutterfire](https://github.com/FirebaseExtended/flutterfire/issues/2653) there are plans to change from using `PlatformException`s with `String`s to specifically typed `Exception`s or an `error` member of `AuthResult`. 
 
+#### Handling account-exists-with-different-credential Errors
+- [Authenticate Using GitHub with JavaScript  |  Firebase > Handling account-exists-with-different-credential Errors](https://firebase.google.com/docs/auth/web/github-auth#expandable-1)
+
 ### Auth State 
 #### Anonymous Sign In 
 
