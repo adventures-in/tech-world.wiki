@@ -27,40 +27,40 @@
 	  ],
 	  "description": "reducer class"
     },
-    "built_value class": {
-	"prefix": "blt_class",
-	"body": [
-        "library ${TM_FILENAME_BASE};",
-        "",
-        "import 'dart:convert';",
-        "",
-        "import 'package:${WORKSPACE_NAME}/models/app/serializers.dart';",
-        "import 'package:built_value/built_value.dart';",
-        "import 'package:built_value/serializer.dart';",
-        "import 'package:meta/meta.dart';",
-        "",
-        "part '${TM_FILENAME_BASE}.g.dart';",
-        "",
-        "abstract class ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g} implements Built<${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}, ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}Builder> {",
-        "  ${1} get ${2};",
-        "",
-        "\t${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}._();",
-        "",
-        "\tfactory ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}({@required ${1} ${2}}) = _$${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}._;",
-        "",
-        "\tfactory ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}.by([void Function(${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}Builder) updates]) = _$${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g};",
-        "",
-        "\tObject toJson() =>",
-        "\t\tserializers.serializeWith(${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}.serializer, this);",
-        "",
-        "",
-        "\tstatic ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g} fromJson(String jsonString) =>",
-        "\t\tserializers.deserializeWith(${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}.serializer, json.decode(jsonString));",
-	"",
-        "\tstatic Serializer<${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}> get serializer => _$${TM_FILENAME_BASE/([a-z]*)_+([a-z]*)/${1:/lower}${2:/capitalize}/g}Serializer;",
-        "}"
-      ],
-      "description": "dart built_value class"
+	"built_value class": {
+	    "prefix": "blt_class",
+	    "body": [
+            "library ${TM_FILENAME_BASE};",
+            "",
+            "import 'dart:convert';",
+            "",
+            "import 'package:${WORKSPACE_NAME}/models/app/serializers.dart';",
+            "import 'package:built_value/built_value.dart';",
+            "import 'package:built_value/serializer.dart';",
+            "import 'package:meta/meta.dart';",
+            "",
+            "part '${TM_FILENAME_BASE}.g.dart';",
+            "",
+            "abstract class ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g} implements Built<${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}, ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}Builder> {",
+            "  ${1} get ${2};",
+            "",
+            "\t${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}._();",
+            "",
+            "\tfactory ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}({@required ${1} ${2}}) = _$${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}._;",
+            "",
+            "\tfactory ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}.by([void Function(${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}Builder) updates]) = _$${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g};",
+            "",
+            "\tObject toJson() =>",
+            "\t\tserializers.serializeWith(${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}.serializer, this);",
+            "",
+            "",
+            "\tstatic ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g} fromJson(String jsonString) =>",
+            "\t\tserializers.deserializeWith(${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}.serializer, json.decode(jsonString));",
+			"",
+            "\tstatic Serializer<${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}> get serializer => _$${TM_FILENAME_BASE/([a-z]*)_+([a-z]*)/${1:/lower}${2:/capitalize}/g}Serializer;",
+            "}"
+	  ],
+	  "description": "dart built_value class"
     },
     "redux action": {
         "prefix": "blt_act",
@@ -126,7 +126,7 @@
             "\tObject toJson() => serializers.serializeWith(${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}.serializer, this);",
             "}",
 	  ],
-    }	
+    }
 }
 ```
 
