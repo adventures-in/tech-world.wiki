@@ -1,3 +1,15 @@
+### Integration tests (WIP) 
+1. install [redux-devtools-cli](https://github.com/reduxjs/redux-devtools/tree/master/packages/redux-devtools-cli)
+   - `npm install -g redux-devtools-cli`
+1. run redux devtools
+   - `redux-devtools --open`
+1. setup chrome driver 
+   - [An introduction to integration testing > Flutter Web](https://flutter.dev/docs/cookbook/testing/integration/introduction#6b-web)
+1. run chrome driver 
+   - `~/utils/chromedriver --port=4444`
+1. run the integration tests 
+   - `flutter drive --target=test_driver/app.dart --browser-name=chrome --release -d chrome`
+
 
 ## Integration Tests 
 
