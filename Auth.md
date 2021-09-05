@@ -1,9 +1,3 @@
-
-## Common Destinations
-- https://adventures-in-tech-world.web.app/#/
-- [GitHub OAuth application settings](https://github.com/organizations/Adventures-In/settings/applications/1327180)
-- [adventures-in-tech-world > cloud functions – Firebase console](https://console.firebase.google.com/project/adventures-in-tech-world/functions/logs?search=&severity=DEBUG&)
-
 ## Auth Providers 
 
 ### GitHub 
@@ -47,37 +41,7 @@ As described in [[FIREBASE_AUTH] Consider strongly typing exceptions and/or retu
 
 ## App Auth Flow
 
-Initial State:
-- `step` => `checking` 
-- `userData` => null 
-
-### Auth Steps 
-#### checking 
-- the inital step 
-
-#### signingInAnonymously 
-- 
-
-#### checkingForGitHubToken
-- 
-
-#### waitingForInput
-- 
-
-#### requestingGitHubAuth
-- 
-
-#### exchangingCode
-- 
-
-#### exchangedCode
-- 
-
-#### linkingGitHub
-- 
-
-#### signingInWithFirebase
-- 
+### Getting a token
 
 1. listen to firebase auth state 
 
@@ -102,11 +66,6 @@ token found
 - call `authService.signInWithFirebase()`
 - store `Adventurer`
 - store `AuthState.signedInWithFirebase`
- 
-
-#### CheckAuthState 
-
-- 
 
 ### Using the GitHub token 
 
@@ -152,7 +111,11 @@ There are some powerful options for configuring hosting:
 - [functions-samples/authorized-https-endpoint at master · firebase/functions-samples](https://github.com/firebase/functions-samples/tree/master/authorized-https-endpoint) 
 
 
-## Resources: 
+## Resources:
+
+- https://adventures-in-tech-world.web.app/#/
+- [GitHub OAuth application settings](https://github.com/organizations/Adventures-In/settings/applications/1327180)
+- [adventures-in-tech-world > cloud functions – Firebase console](https://console.firebase.google.com/project/adventures-in-tech-world/functions/logs?search=&severity=DEBUG&)
 - [Advance Url Navigation for Flutter Web - Flutter Community - Medium](https://medium.com/flutter-community/advance-url-navigation-for-flutter-web-d8b5f2d424e6)
 - [onGenerateRoute property - MaterialApp class - material library - Dart API](https://api.flutter.dev/flutter/material/MaterialApp/onGenerateRoute.html)
 - [Flutter - Flutter Web - 404 - Direct URL - No Hash](https://www.didierboelens.com/2020/02/flutter-web-404-direct-url-no-hash/)
@@ -161,4 +124,3 @@ There are some powerful options for configuring hosting:
 - [HTTP Functions  |  Cloud Functions Documentation  |  Google Cloud](https://cloud.google.com/functions/docs/writing/http)
 - [Get Query Strings and Parameters in Express.js](https://stackabuse.com/get-query-strings-and-parameters-in-express-js/)
 - [Implementing Firebase GitHub Authentication in Flutter](https://medium.com/flutter-community/implementing-firebase-github-authentication-in-flutter-1c49a172c648)
-
